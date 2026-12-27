@@ -1,0 +1,36 @@
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Vector Index Cache
+# Note: vector_index/ contains only public PDF chunk embeddings & metadata (no secrets),
+# so it may be committed for instant Streamlit Community Cloud cold starts.
+# If deleted or if source PDFs/config change, app.py rebuilds it automatically.
+.cache/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/

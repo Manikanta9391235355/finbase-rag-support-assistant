@@ -1,0 +1,115 @@
+{
+  "corpus_fingerprint": "6fe605849fc599e1996298fbdfd348a917c8974e8ff644aa1f00c3a99444c187",
+  "embedding_model": "gemini-embedding-001",
+  "embedding_dimension": 768,
+  "requested_dimension": 768,
+  "num_indexed_chunks": 135,
+  "num_total_chunks_before_dedup": 747,
+  "sources": [
+    "sample_1.pdf",
+    "sample_2.pdf",
+    "sample_3.pdf",
+    "sample_4.pdf",
+    "sample_5.pdf",
+    "sample_6.pdf"
+  ],
+  "built_at_utc": "2026-12-27T14:00:06.026117+00:00",
+  "ingestion_stats": {
+    "files_loaded": 6,
+    "total_pages": 152,
+    "empty_or_low_quality_pages": 0,
+    "total_tables": 106,
+    "total_currency_glyphs_normalized": 686,
+    "anomalies": [
+      "sample_4.pdf p.2: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+      "sample_4.pdf p.3: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+      "sample_4.pdf p.4: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+      "sample_4.pdf p.5: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+      "sample_4.pdf p.6: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+      "sample_4.pdf p.7: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+      "sample_4.pdf p.8: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+      "sample_5.pdf p.9: Possible truncated currency value '1,00,0' in source PDF (preserved verbatim)."
+    ],
+    "documents": [
+      {
+        "source": "sample_1.pdf",
+        "document_title": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+        "document_code": "FB-POL-FDW-2026-V3",
+        "effective_date": "October 1, 2026",
+        "pages": 25,
+        "tables": 16,
+        "currency_glyphs_normalized": 121,
+        "low_quality_pages": 0,
+        "anomalies": []
+      },
+      {
+        "source": "sample_2.pdf",
+        "document_title": "FinBase Payments, UPI & Refund Settlement SOP",
+        "document_code": "FB-SOP-PAY-2026-V4",
+        "effective_date": "October 1, 2026",
+        "pages": 25,
+        "tables": 19,
+        "currency_glyphs_normalized": 49,
+        "low_quality_pages": 0,
+        "anomalies": []
+      },
+      {
+        "source": "sample_3.pdf",
+        "document_title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement",
+        "document_code": "FB-POL-CC-2026-V5",
+        "effective_date": "October 1, 2026",
+        "pages": 26,
+        "tables": 20,
+        "currency_glyphs_normalized": 145,
+        "low_quality_pages": 0,
+        "anomalies": []
+      },
+      {
+        "source": "sample_4.pdf",
+        "document_title": "FinBase Digital Savings Accounts & Banking Operations Manual",
+        "document_code": "FB-POL-SAV-2026-V3",
+        "effective_date": "October 1, 2026",
+        "pages": 25,
+        "tables": 20,
+        "currency_glyphs_normalized": 235,
+        "low_quality_pages": 0,
+        "anomalies": [
+          "sample_4.pdf p.2: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+          "sample_4.pdf p.3: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+          "sample_4.pdf p.4: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+          "sample_4.pdf p.5: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+          "sample_4.pdf p.6: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+          "sample_4.pdf p.7: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim).",
+          "sample_4.pdf p.8: Possible truncated currency value '5,00,0' in source PDF (preserved verbatim)."
+        ]
+      },
+      {
+        "source": "sample_5.pdf",
+        "document_title": "FinBase Personal Loans Master Policy & Operational Manual",
+        "document_code": "FB-POL-PL-2026-V4",
+        "effective_date": "October 1, 2026",
+        "pages": 26,
+        "tables": 16,
+        "currency_glyphs_normalized": 88,
+        "low_quality_pages": 0,
+        "anomalies": [
+          "sample_5.pdf p.9: Possible truncated currency value '1,00,0' in source PDF (preserved verbatim)."
+        ]
+      },
+      {
+        "source": "sample_6.pdf",
+        "document_title": "FinBase KYC Verification, Compliance & Security Master Document",
+        "document_code": "FB-POL-KYC-SEC-2026-V5",
+        "effective_date": "October 1, 2026",
+        "pages": 25,
+        "tables": 15,
+        "currency_glyphs_normalized": 48,
+        "low_quality_pages": 0,
+        "anomalies": []
+      }
+    ],
+    "total_chunks_before_dedup": 747,
+    "indexed_canonical_chunks": 135,
+    "dedup_saved_chunks": 612
+  }
+}
