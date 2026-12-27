@@ -159,6 +159,65 @@ st.markdown(
             margin-top: 0.5rem;
             margin-bottom: 0.8rem;
         }
+        /* Bottom chat input bar — crisp white surface with high-contrast dark text */
+        div[data-testid="stBottom"],
+        div[data-testid="stBottom"] > div,
+        div[data-testid="stBottomBlockContainer"] {
+            background-color: #F4F7FB !important;
+        }
+        div[data-testid="stChatInput"] {
+            background-color: #FFFFFF !important;
+            border: 1.5px solid #CBD5E1 !important;
+            border-radius: 14px !important;
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08) !important;
+        }
+        div[data-testid="stChatInput"]:focus-within {
+            border-color: #2563EB !important;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16) !important;
+        }
+        div[data-testid="stChatInput"] > div,
+        div[data-testid="stChatInput"] form,
+        div[data-testid="stChatInput"] [data-baseweb="base-input"],
+        div[data-testid="stChatInput"] [data-baseweb="textarea"] {
+            background-color: #FFFFFF !important;
+            color: #0F172A !important;
+        }
+        div[data-testid="stChatInput"] textarea,
+        div[data-testid="stChatInput"] input,
+        div[data-testid="stChatInput"] [contenteditable="true"] {
+            background-color: #FFFFFF !important;
+            color: #0F172A !important;
+            -webkit-text-fill-color: #0F172A !important;
+            caret-color: #2563EB !important;
+            font-size: 0.96rem !important;
+        }
+        div[data-testid="stChatInput"] textarea::placeholder,
+        div[data-testid="stChatInput"] input::placeholder {
+            color: #64748B !important;
+            -webkit-text-fill-color: #64748B !important;
+            opacity: 1 !important;
+        }
+        div[data-testid="stChatInput"] button {
+            background-color: #2563EB !important;
+            color: #FFFFFF !important;
+            border-radius: 10px !important;
+        }
+        div[data-testid="stChatInput"] button svg {
+            fill: #FFFFFF !important;
+            color: #FFFFFF !important;
+        }
+        div[data-testid="stChatInput"] button:disabled {
+            background-color: #E2E8F0 !important;
+            color: #64748B !important;
+        }
+        div[data-testid="stChatInput"] button:disabled svg {
+            fill: #64748B !important;
+            color: #64748B !important;
+        }
+        /* Keep sidebar dark navy buttons unaffected by general chat/widget colors */
+        section[data-testid="stSidebar"] div[data-testid="stMarkdownContainer"] p {
+            color: #E2E8F0 !important;
+        }
         /* Rewrite chip */
         .rewrite-note {
             font-size: 0.78rem;
